@@ -1,0 +1,31 @@
+{
+  "name": "chargeback-shield-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency Visa CE3.0 & Stripe Dispute Evidence PDF engine, 10-point merchant chargeback vulnerability scanner, $29 Defense Kit ZIP, CLI/stdio MCP & $0.02 Base USDC x402 API.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "chargeback-shield": "./bin/cli.mjs",
+    "chargeback-shield-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "stripe-dispute",
+    "chargeback-prevention",
+    "visa-ce3",
+    "compelling-evidence",
+    "friendly-fraud",
+    "pdf-generator",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

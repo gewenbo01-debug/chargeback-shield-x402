@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/chargeback-shield-x402",
+  "description": "Visa CE3.0 & Stripe dispute evidence PDF generator and 10-point merchant chargeback scanner.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/chargeback-shield-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://chargeback.psyverse.fun/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chargeback.psyverse.fun/mcp"
+    }
+  ]
+}
