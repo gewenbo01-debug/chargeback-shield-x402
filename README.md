@@ -1,5 +1,7 @@
 # ChargebackShield x402 · Visa CE3.0 & Stripe Dispute Evidence Engine
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-chargeback-shield-x402-63bdda10/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-chargeback-shield-x402-63bdda10)
+
 Zero-dependency Visa Compelling Evidence 3.0 (CE3.0) & Stripe dispute evidence PDF generator (`<5ms` pure-Node `%PDF-1.4`), SSRF-safe 10-point merchant chargeback vulnerability scanner, `$29` Defense Kit ZIP, stdio/HTTP MCP server, and `$0.02` Base USDC x402 API.
 
 ## Links
